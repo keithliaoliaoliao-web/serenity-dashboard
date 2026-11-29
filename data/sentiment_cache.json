@@ -73921,5 +73921,47 @@
     "risk": "",
     "model": "gemini-3.6-flash",
     "analyzed_at": "2026-11-28T10:14:34Z"
+  },
+  "2126948381755138312": {
+    "id": "2126948381755138312",
+    "tweet_id": "2126948381755138312",
+    "sentiment": "Bullish",
+    "stances": {
+      "AAOI": "Bullish",
+      "AXTI": "Bullish"
+    },
+    "summary": "作者看好AAOI與AXTI，認為AI非泡沫且長期前景佳。",
+    "translation_zh": "大家可以盡情嘲笑整個AI產業的暴跌，從AXTI到AAOI，或是像Sharon到鎧俠等其他公司。然而，我認為AI並非投機泡沫，而是人類史上最重大的技術，且不會在2027年結束。我的",
+    "risk": "推文提到目前整體AI概念股出現市場暴跌的情勢。",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-11-29T08:40:47Z"
+  },
+  "2126907956880941430": {
+    "id": "2126907956880941430",
+    "tweet_id": "2126907956880941430",
+    "sentiment": "Bearish",
+    "stances": {
+      "LITE": "Neutral",
+      "SIVE": "Bearish"
+    },
+    "summary": "作者對 $SIVE 財報表達疑慮偏看空，對 $LITE 保持中立。",
+    "translation_zh": "在 $SIVE 財報公布前 2 天，我將表達我的疑慮、對原本投資論述的修改，以及他們未來仍具備的優勢：我原本的論述圍繞在 CPO，期望透過在美股那斯達克上市來加快籌資與併購，成長為像 $LITE 一樣的公司。我相信機構法人當時也看到了類似的願景。",
+    "risk": "作者在 $SIVE 財報公布前表達對公司的疑慮，並修改了原本的投資論述。",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-11-29T08:41:40Z"
+  },
+  "2126860868759830666": {
+    "id": "2126860868759830666",
+    "tweet_id": "2126860868759830666",
+    "sentiment": "Bullish",
+    "stances": {
+      "IREN": "Bullish",
+      "NBIS": "Bullish"
+    },
+    "summary": "AI算力需求若爆發，看好NBIS與IREN前景翻轉。",
+    "translation_zh": "Leopold 旗下的 Situational Awareness 基於 AI 遞迴自我改進（RSI）對現貨算力租賃價格進行預測。即便最終僅達到預測水準的三分之一，$NBIS、$IREN、Sharon AI、Coreweave、SpaceX 乃至整個 Neocloud 產業的前景都可能迎來翻天覆地的變化。",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-11-29T08:43:22Z"
   }
 }
