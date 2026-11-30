@@ -73977,5 +73977,27 @@
     "risk": "推文中提及信用違約交換（CDS）利差偏高。",
     "model": "gemini-3.6-flash",
     "analyzed_at": "2026-11-30T00:00:44Z"
+  },
+  "2127266845942329831": {
+    "id": "2127266845942329831",
+    "tweet_id": "2127266845942329831",
+    "sentiment": "Bullish",
+    "stances": {},
+    "summary": "作者對 AI 技術的迅速進步持樂觀看多立場。",
+    "translation_zh": "2024 年 AI 事故報告：「數錯了 strawberry 這個單字中字母 R 的個數」 2026 年 AI 事故報告：「AI 可能已經破解了 2048 位元 RSA 加密演算法。」（馬斯克也聽說了這個傳聞） 嗯，我還是看好 AI https://t.co/ABLsHqp3Wv",
+    "risk": "提及 AI 可能破解 2048 位元 RSA 加密演算法的潛在資訊安全風險。",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-11-30T07:56:17Z"
+  },
+  "2127212165463712176": {
+    "id": "2127212165463712176",
+    "tweet_id": "2127212165463712176",
+    "sentiment": "Bullish",
+    "stances": {},
+    "summary": "Situational Awareness重倉Kioxia，看好其股價表現。",
+    "translation_zh": "日本的大家放心吧！由Leopold領導的Situational Awareness前來拯救Kioxia（285A）了！（畢竟這是他們持倉最多的股票）",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-11-30T07:56:21Z"
   }
 }
