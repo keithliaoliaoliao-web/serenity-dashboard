@@ -73999,5 +73999,58 @@
     "risk": "",
     "model": "gemini-3.6-flash",
     "analyzed_at": "2026-11-30T07:56:21Z"
+  },
+  "2127495192005800278": {
+    "id": "2127495192005800278",
+    "tweet_id": "2127495192005800278",
+    "sentiment": "Bullish",
+    "stances": {
+      "AMZN": "Neutral",
+      "SIVE": "Bullish"
+    },
+    "summary": "SIVE若為亞馬遜供應晶片，看好其通訊潛力。",
+    "translation_zh": "如果 SIVE 為亞馬遜低軌衛星或 SpaceX（前者可能性較大）提供大批量客製化 IC，作為其新航太客戶（「大規模」、「知名品牌」、「太空星座提供者」），我可能太低估了他們相對光子學的無線/衛星通訊業務。",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-11-30T21:14:11Z"
+  },
+  "2127481022694736237": {
+    "id": "2127481022694736237",
+    "tweet_id": "2127481022694736237",
+    "sentiment": "Bullish",
+    "stances": {
+      "SIVE": "Bullish"
+    },
+    "summary": "推主看好 SIVE 財報揭露的營收與產能潛力。",
+    "translation_zh": "$SIVE 財報：「在格拉斯哥與合作夥伴支援下，我們每年可支援 15 億至 20 億美元的營收。」太棒的財務資訊揭露，這正是我想看到的。感謝 Sivers 管理層回應投資人回饋。即使產能利用率僅達 50%，也有 7.5 億至 10 億美元。",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-11-30T21:14:49Z"
+  },
+  "2127456251567304972": {
+    "id": "2127456251567304972",
+    "tweet_id": "2127456251567304972",
+    "sentiment": "Bullish",
+    "stances": {
+      "SIVE": "Bullish"
+    },
+    "summary": "作者因 SIVE 與大廠洽談產能而對其持看多態度。",
+    "translation_zh": "來自 $SIVE 財報消息：- Sivers 正與一家超大型雲端業者及另一家一線模組製造商（非 Jabil）洽談，以確保 100mW 雷射光的重大產能。好吧好吧，我會給 Sivers 時間發酵。期待很快看到財報會議紀錄。",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-11-30T21:16:22Z"
+  },
+  "2127450340866011285": {
+    "id": "2127450340866011285",
+    "tweet_id": "2127450340866011285",
+    "sentiment": "Bullish",
+    "stances": {
+      "NVDA": "Bullish"
+    },
+    "summary": "作者支持黃仁勳改革輝達董事會，看好NVDA。",
+    "translation_zh": "我完全支持黃仁勳在輝達的動漫式復仇大戲。根據 Semafor 報導，輝達正考慮對董事會進行全面改革。",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-11-30T21:16:54Z"
   }
 }
