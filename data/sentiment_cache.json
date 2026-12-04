@@ -74816,5 +74816,83 @@
     "risk": "",
     "model": "gemini-3.5-flash-lite",
     "analyzed_at": "2026-12-03T11:18:39Z"
+  },
+  "2128711898699059205": {
+    "id": "2128711898699059205",
+    "tweet_id": "2128711898699059205",
+    "sentiment": "Bullish",
+    "stances": {
+      "TSLA": "Bullish"
+    },
+    "summary": "馬斯克宣布Optimus百萬產能建置，看多特斯拉。",
+    "translation_zh": "真的很期待 2028 年人形機器人的供應鏈瓶頸開始顯現（現在才 2026 年，我們還是稍微早了點）。在今天的 $TSLA 問答環節，馬斯克談到了將 Optimus 產量擴大到百萬台級別的目標：「弗里蒙特工廠的 Optimus 產線已經完成安裝與測試（年產能 100 萬台）。德州年產能 1,000 萬台的工廠也在推進中」https://t.co/vpXnKyWPZ2",
+    "risk": "推文提到 2028 年人形機器人可能面臨供應鏈瓶頸。",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-04T07:46:30Z"
+  },
+  "2128703735862059305": {
+    "id": "2128703735862059305",
+    "tweet_id": "2128703735862059305",
+    "sentiment": "Neutral",
+    "stances": {
+      "COHR": "Neutral",
+      "NVDA": "Neutral"
+    },
+    "summary": "提及NVDA與COHR過往雷射佈局，對兩者持中立看法。",
+    "translation_zh": "撇開 OpenAI 的 ARR 數字引發 AI 市場恐慌不談... 劍橋似乎正在恐慌性購買 2027-2028 年上線的低階 CW 雷射產能；這讓人想起輝達（$NVDA）透過投資 $COHR 和 Lumentum 壟斷 EML/UHP 雷射的往事。推薦延伸閱讀：https://t.co/HMDKCoKzO8",
+    "risk": "OpenAI 的 ARR 數字引發 AI 市場恐慌，且提及市場出現恐慌性採購產能。",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-04T07:46:38Z"
+  },
+  "2128610756434469363": {
+    "id": "2128610756434469363",
+    "tweet_id": "2128610756434469363",
+    "sentiment": "Bullish",
+    "stances": {
+      "ANT": "Bullish"
+    },
+    "summary": "推主提及ANT公告提振PQC概念，徵求看多標的。",
+    "translation_zh": "好的各位，讓我們來集思廣益關於新後量子密碼學（PQC）突破的交易點子：因為許多原本預計在 2030 年之後的支出，現在因 $ANT、OpenAI 與美國政府的公告而提前了。你最看好的做多標的是什麼？為什麼？",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-04T07:46:44Z"
+  },
+  "2128578292068602118": {
+    "id": "2128578292068602118",
+    "tweet_id": "2128578292068602118",
+    "sentiment": "Bullish",
+    "stances": {
+      "NVDA": "Bullish"
+    },
+    "summary": "黃仁勳闡述NVDA地緣政治優勢，對其看多。",
+    "translation_zh": "黃仁勳針對輝達（$NVDA）與地緣政治政策提出了令人信服的論點。美國對中國稀土依賴背後的邏輯反過來也成立：「全世界將其經濟建立在美國科技之上，對美國是有利的」",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-04T07:46:50Z"
+  },
+  "2128562700288712733": {
+    "id": "2128562700288712733",
+    "tweet_id": "2128562700288712733",
+    "sentiment": "Bullish",
+    "stances": {
+      "NBIS": "Bullish",
+      "SNDK": "Bullish"
+    },
+    "summary": "看好$NBIS與$SNDK，預計空方很快將回去冬眠。",
+    "translation_zh": "我感覺那些因為 $NBIS 和 $SNDK 而喊著 AI 交易結束的空頭，很快又要回去冬眠了。",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-04T07:46:58Z"
+  },
+  "2128384798020534696": {
+    "id": "2128384798020534696",
+    "tweet_id": "2128384798020534696",
+    "sentiment": "Bullish",
+    "stances": {},
+    "summary": "NSA建議採用後量子加密，看好PQC晶片與硬體概念股。",
+    "translation_zh": "美國國家安全局（NSA）建議：「立即過渡至後量子加密（PQC）以保護國家安全系統。」PQC晶片與硬體即將成為當前資安交易中的重大驚喜。",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-04T07:47:04Z"
   }
 }
