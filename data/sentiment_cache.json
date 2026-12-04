@@ -74894,5 +74894,31 @@
     "risk": "",
     "model": "gemini-3.6-flash",
     "analyzed_at": "2026-12-04T07:47:04Z"
+  },
+  "2128829756334621065": {
+    "id": "2128829756334621065",
+    "tweet_id": "2128829756334621065",
+    "sentiment": "Bullish",
+    "stances": {
+      "AXTI": "Bullish"
+    },
+    "summary": "下游擴大雷射採購協議，看多AXTI需求。",
+    "translation_zh": "正如我先前提到劍橋科技（中國光模組廠）大量掃貨市售 CW 雷射產能... CIG 今天也宣布與 Casela（向 $AXTI 採購的中國私營雷射供應商）擴大雷射供應採購協議： - 2027 年：75/100 mW 雷射供應 https://t.co/60RW73rfRG",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-04T16:53:40Z"
+  },
+  "2128775673544401304": {
+    "id": "2128775673544401304",
+    "tweet_id": "2128775673544401304",
+    "sentiment": "Bullish",
+    "stances": {
+      "SIVE": "Bullish"
+    },
+    "summary": "SIVE執行長大舉增持股份，看好未來營收成長看多。",
+    "translation_zh": "SIVE 執行長 Vickram 剛在最新申報文件中揭露購入 463,930 股 Sivers 股票！這家市值約 4.2 億美元的公司正大幅擴張：在產業瓶頸期，預估雷射年產能營收可達約 15 億至 20 億美元。客戶與合作夥伴更涵蓋美國超大型雲端業者及多家一線光通訊大廠。",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-04T16:53:49Z"
   }
 }
