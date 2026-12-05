@@ -74955,5 +74955,19 @@
     "risk": "",
     "model": "gemini-3.8-flash",
     "analyzed_at": "2026-12-05T07:26:46Z"
+  },
+  "2129209352020275701": {
+    "id": "2129209352020275701",
+    "tweet_id": "2129209352020275701",
+    "sentiment": "Neutral",
+    "stances": {
+      "AAOI": "Bearish",
+      "GOOGL": "Bullish"
+    },
+    "summary": "Google鎖定DSP產能偏多，AAOI受瓶頸限制看空。",
+    "translation_zh": "$GOOGL 效仿輝達，正在為其他業者製造供應瓶頸。通路調查顯示，Google 鎖定了約 2000 萬顆光學 DSP 產能並分配給模組合作夥伴。諷刺的是，$AAOI 正面臨這些 DSP 瓶頸，進而限制了其 1.6T 光收發模組的進展。",
+    "risk": "AAOI 面臨光學 DSP 產能瓶頸，限制了其 1.6T 光收發模組的推展。",
+    "model": "gemini-3.8-flash",
+    "analyzed_at": "2026-12-05T17:03:40Z"
   }
 }
