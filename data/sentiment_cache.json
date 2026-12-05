@@ -74944,5 +74944,16 @@
     "risk": "底層加密技術（橢圓曲線/ECDLP）恐被破解，威脅比特幣網路安全性。",
     "model": "gemini-3.8-flash",
     "analyzed_at": "2026-12-04T23:47:48Z"
+  },
+  "2129003591193252236": {
+    "id": "2129003591193252236",
+    "tweet_id": "2129003591193252236",
+    "sentiment": "Neutral",
+    "stances": {},
+    "summary": "OpenAI否認證實P=BQP，市場中立看待傳聞虛驚。",
+    "translation_zh": "OpenAI前線主管Dan Roberts表示：「可以確認我們並沒有證明P=BQP的這個結果。」虛驚一場？",
+    "risk": "",
+    "model": "gemini-3.8-flash",
+    "analyzed_at": "2026-12-05T07:26:46Z"
   }
 }
