@@ -2,43 +2,43 @@
   "NBIS": {
     "ticker": "NBIS",
     "ai": true,
-    "thesis_story": "2025年9月作者開始看好NBIS，隨後在2026年9月將所有Neocloud持股整合集中至NBIS。其看好理由包括：NBIS與Palantir及Databricks等建立關鍵合作展現技術護城河；GPU租賃價格順利調漲且SOTP價值顯著（持股Clickhouse等）；加上具備Citibank低成本融資設施，財務結構比CoreWeave等同業更永續。2026年11月NBIS公佈Q3營收與EBITDA大幅成長，並簽署超百億合約。儘管期間經歷市場擁擠交易解套引發的股價劇烈波動，作者仍堅定看好其具備成為下一個Hyperscaler的潛力。",
+    "thesis_story": "Serenity 自 2025 年 9 月將 NBIS 列為看好標的，隨後將新雲端（Neocloud）投資全數集中於 Nebius。2026 年 9 月起，他強調其融資成本顯著優於同業、具備持有 Clickhouse 等 SOTP 價值，且 GPU 租金強勁調漲；同月 Nebius 成為 Palantir 首選主權 AI 基礎設施夥伴。2026 年 10 月至 11 月板塊大幅回調時，他維持逆勢看多，指出 Databricks 選擇 Nebius 證實其架構隔離的技術護城河，Q3 財報更展現簽約超 120 億美元的高增長。他認為大型集群租金持續走高，NBIS 有潛力成為下一個 Hyperscaler，目前立場堅定看多。",
     "milestones": [
       {
         "tweet_id": "2097327653116363127",
-        "title": "結盟PLTR成為首選夥伴",
-        "significance": "宣布與PLTR合作並被指定為主權AI基礎設施首選夥伴，強化政企影響力。"
+        "title": "結盟PLTR主權AI",
+        "significance": "成為Palantir首選主權AI基礎設施夥伴，開啟美國政府與企業端重大落地機會。"
       },
       {
-        "tweet_id": "2103139052363133062",
-        "title": "持股集中至NBIS",
-        "significance": "展現對NBIS相對同業出色的信心，決定將Neocloud領域投資全數集中於NBIS。"
+        "tweet_id": "2120866647930187882",
+        "title": "Q3財報與合約爆發",
+        "significance": "單季簽署超120億美元新約、營收季增68%且租金續漲，驗證超高速成長與商業化能力。"
       },
       {
         "tweet_id": "2125115492935549060",
-        "title": "獲Databricks選用",
-        "significance": "Databricks經過嚴格評估後選擇Nebius，驗證其在算力隔離上的技術護城河。"
+        "title": "獲Databricks採用",
+        "significance": "獲Databricks嚴格評估後唯一選定，證實其具備嚴密租戶隔離的高技術護城河。"
       }
     ],
     "risks": [
       {
         "tweet_id": "2114495814538285526",
-        "point": "多數Neocloud面臨債務利息負擔，僅極少數具護城河者能存活。"
-      },
-      {
-        "tweet_id": "2123805601411277149",
-        "point": "市場情緒惡化導致成長股與AI相關標的面臨大幅修正風險。"
+        "point": "Neocloud產業融資與債務高昂，數年內僅少數具護城河者能生存。"
       },
       {
         "tweet_id": "2126164719522426935",
-        "point": "擁擠持倉平倉與散戶熱門股賣壓，易造成股價非理性劇烈下挫。"
+        "point": "晶片出口限制與擁擠倉位踩踏，易引發零售熱門股不成比例的劇烈拋售。"
+      },
+      {
+        "tweet_id": "2126617345569567144",
+        "point": "小規模集群（約5000張以下）租金正在下滑，算力市場呈現結構分化。"
       }
     ],
-    "tweet_count": 733,
-    "last_tweet_id": "2128562700288712733",
-    "analyzed_count": 733,
-    "generated_at": "2026-12-04T07:49:39Z",
-    "model": "gemini-3.6-flash"
+    "tweet_count": 734,
+    "last_tweet_id": "2129333094318854452",
+    "analyzed_count": 734,
+    "generated_at": "2026-12-05T23:06:56Z",
+    "model": "gemini-3.7-flash"
   },
   "LITE": {
     "ticker": "LITE",
@@ -3377,47 +3377,47 @@
   "SPCX": {
     "ticker": "SPCX",
     "ai": true,
-    "thesis_story": "Serenity 對 SPCX 的論點始於 2026 年 5 月，起初將其視為太空與 AI 基礎設施的重要參與者。在 2026 年 6 月至 7 月間，隨著 Jim Cramer 的喊進與市場對其估值過高的爭議（如 Raymond James 給出高達 10 兆美元估值），其立場在看多與看空之間擺盪，並指出其巨額 IPO 曾吸乾市場流動性。進入 2026 年 10 月與 11 月，隨著 SPCX 大幅上調資本支出、投入高達 400 億美元採購輝達 GPU 並積極佈局算力租賃與光學網路（如收購 Mesh），Serenity 的立場轉為強烈看多，認為其在高效能算力叢集與 Neocloud 領域的強勁實體需求證明瞭 AI 基礎設施的獲利潛力，未受市場雜音動搖。",
+    "thesis_story": "作者自2026年5月起視SPCX為太空與軌道運算核心，但6至7月上市期間對高估值與炒作保持戒心，並指出市值暴跌風險。然而，隨著SPCX在AI與算力領域展現強大變現能力——包括7月達成450億美元利潤豐厚的算力合約、10月財報大幅調升Q4資本支出至350-400億美元並融資400億美元採購GPU，作者轉向高度看好其新雲端（Neocloud）與太空基建龍頭地位。儘管作者在10至11月批評馬斯克在X上打壓競業言論及供應鏈瓶頸，但截至12月，因SPCX大型運算集群租金顯著上漲並積極搶購算力，作者對其長期營運與商業模式維持正面評價。",
     "milestones": [
       {
-        "tweet_id": "2060806434963763294",
-        "title": "SPCX尚未上市",
-        "significance": "2026 年 5 月指出散戶對 SpaceX IPO 有高度需求，對比當時買錯代號的現象，點出 SPCX 備受市場關注。"
+        "tweet_id": "2072745577310564861",
+        "title": "IPO估值過高風險",
+        "significance": "指出SPCX上市前拉高估值定價荒謬，奠定對其短期市值修正與炒作的警惕立場。"
       },
       {
-        "tweet_id": "2074466925263061100",
-        "title": "高估值爭議",
-        "significance": "2026 年 7 月指出機構給予 SPCX 極高的目標價與市值，反映出市場對其估值 anchoring 與稀缺性的心理拉鋸。"
+        "tweet_id": "2078175882620059719",
+        "title": "450億算力交易",
+        "significance": "凸顯SPCX鉅額算力交易的盈利能力，確認其跨足Neocloud算力租賃的成功轉型。"
       },
       {
         "tweet_id": "2112674175446089985",
-        "title": "大幅上調資本支出",
-        "significance": "2026 年 10 月指出 SPCX 將 Q4 資本支出大幅調高至 35-40 億美元，展現強勁實體需求，鞏固其 AI 基礎設施地位。"
+        "title": "Q4資本支出翻倍",
+        "significance": "財報將Q4資本支出大幅倍增至350-400億美元，徹底確立對AI半導體與基礎建設的強烈信心。"
       }
     ],
     "risks": [
       {
-        "tweet_id": "2069068801329774691",
-        "point": "知名分析師喊進後市值大幅回落，顯示出短線波動與市場情緒反轉的風險。"
+        "tweet_id": "2072745577310564861",
+        "point": "IPO前估值被推升至荒謬水準，引發上市後市值大幅回調。"
       },
       {
-        "tweet_id": "2072745577310564861",
-        "point": "近期美國 IPO 模型將估值炒作到 absurd 數字，讓散戶承受過高定價壓力。"
+        "tweet_id": "2076467953995071881",
+        "point": "Starlink Gen 3大幅擴產引發交換機、CCL與PCB供應鏈瓶頸。"
       },
       {
         "tweet_id": "2114477224208535600",
-        "point": "管理層頻繁在社群放大負面敘事，可能對自身或競爭對手的融資造成負面影響。"
+        "point": "馬斯克在社群平台放大對手崩潰論調，可能引發利益衝突與信任問題。"
       },
       {
         "tweet_id": "2118586028944687282",
-        "point": "在市場流動性緊縮的時期進行巨型 IPO，容易吸乾其他成長股的市場資金。"
+        "point": "超大型IPO在市場流動性緊縮時會吸乾成長股資金池。"
       }
     ],
-    "tweet_count": 51,
-    "last_tweet_id": "2126617345569567144",
-    "analyzed_count": 51,
-    "generated_at": "2026-12-02T09:03:32Z",
-    "model": "gemini-3.5-flash-lite"
+    "tweet_count": 52,
+    "last_tweet_id": "2129333094318854452",
+    "analyzed_count": 52,
+    "generated_at": "2026-12-05T23:06:05Z",
+    "model": "gemini-3.7-flash"
   },
   "APLD": {
     "ticker": "APLD",

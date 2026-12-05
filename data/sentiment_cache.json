@@ -74969,5 +74969,19 @@
     "risk": "AAOI 面臨光學 DSP 產能瓶頸，限制了其 1.6T 光收發模組的推展。",
     "model": "gemini-3.8-flash",
     "analyzed_at": "2026-12-05T17:03:40Z"
+  },
+  "2129333094318854452": {
+    "id": "2129333094318854452",
+    "tweet_id": "2129333094318854452",
+    "sentiment": "Bullish",
+    "stances": {
+      "NBIS": "Bullish",
+      "SPCX": "Neutral"
+    },
+    "summary": "大型GPU租金上漲，看好NBIS等算力服務商。",
+    "translation_zh": "馬斯克今天表示 $SPCX 觀察到，大型 GPU 集群的租金正在「顯著」上漲，而小規模 GPU 集群的租金卻在下滑。我認為，對 $NBIS、Sharon AI、IREN、CoreWeave 等專做 GPU 算力的雲端服務商來說，這是一個非常強烈的利多訊號。馬斯克還說，SpaceX 迫切希望租到更多算力，用來運行自家的尖端模型 Grok。",
+    "risk": "小規模 GPU 集群的租金正在下降。",
+    "model": "gemini-3.7-flash",
+    "analyzed_at": "2026-12-05T23:03:58Z"
   }
 }
