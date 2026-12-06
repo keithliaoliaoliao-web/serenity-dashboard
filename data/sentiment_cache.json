@@ -74983,5 +74983,46 @@
     "risk": "小規模 GPU 集群的租金正在下降。",
     "model": "gemini-3.7-flash",
     "analyzed_at": "2026-12-05T23:03:58Z"
+  },
+  "2129422633213296956": {
+    "id": "2129422633213296956",
+    "tweet_id": "2129422633213296956",
+    "sentiment": "Bearish",
+    "stances": {
+      "ANT": "Bearish"
+    },
+    "summary": "破解密碼學風險恐比公眾所知嚴重，看空ANT。",
+    "translation_zh": "我的意思是，當你看到關於 $ANT 或 OpenAI 的 AI 破解現代密碼學所感到的恐懼，實際情況可能比大眾所見還要嚴重得多，因為技術發布往往比公告落後數個月。而且我敢肯定，更多敏感的發現早已與美國國安局或政府分享。",
+    "risk": "AI可能已具備破解現代密碼學能力，潛在資安威脅遠超公眾想像。",
+    "model": "gemini-3.8-flash",
+    "analyzed_at": "2026-12-06T03:49:20Z"
+  },
+  "2129386922799952287": {
+    "id": "2129386922799952287",
+    "tweet_id": "2129386922799952287",
+    "sentiment": "Neutral",
+    "stances": {
+      "NVDA": "Neutral"
+    },
+    "summary": "提及美國政策聚焦NVDA與GPU，持中立看法。",
+    "translation_zh": "我認為近期美國政策主要都透過 GPU 和 $NVDA 的角度看待一切，但這只是多面向問題中的一環。若真要遏阻華為與中國的 AI 能力，我認為最好的方法是從一開始就削弱他們的規模擴展能力。",
+    "risk": "",
+    "model": "gemini-3.8-flash",
+    "analyzed_at": "2026-12-06T03:49:27Z"
+  },
+  "2129372046002172398": {
+    "id": "2129372046002172398",
+    "tweet_id": "2129372046002172398",
+    "sentiment": "Bullish",
+    "stances": {
+      "INFQ": "Neutral",
+      "QNT": "Bullish",
+      "SIVE": "Bullish"
+    },
+    "summary": "英國推量子計畫資助QNT，看好SIVE打入供應鏈。",
+    "translation_zh": "沒錯，英國政府今天公布了一項新的量子計畫，資助了像 $QNT 這樣的公司，並點名 $SIVE 為上游供應商（還有 IQE 也是）。這件事鮮為人知，但 Sivers 其實早已切入新興量子供應鏈：Sivers 很可能也是 $INFQ 的上游供應鏈。",
+    "risk": "",
+    "model": "gemini-3.8-flash",
+    "analyzed_at": "2026-12-06T03:49:35Z"
   }
 }
