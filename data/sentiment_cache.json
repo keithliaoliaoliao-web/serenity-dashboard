@@ -75065,5 +75065,33 @@
     "risk": "",
     "model": "gemini-3.6-flash",
     "analyzed_at": "2026-12-07T15:01:07Z"
+  },
+  "2130112049921589381": {
+    "id": "2130112049921589381",
+    "tweet_id": "2130112049921589381",
+    "sentiment": "Bullish",
+    "stances": {
+      "CRCL": "Bullish"
+    },
+    "summary": "鑑於比特幣市場疑慮，作者看好 CRCL。",
+    "translation_zh": "鑑於近期對 $BTC 的疑慮（我今天看好 $CRCL）... 今天的新報告指出：-「無法確定新發現的橢圓曲線加密技術缺陷有多嚴重」-「部分知情人士表示這既不是 https://t.co/xb6HHedVhv",
+    "risk": "報告指出橢圓曲線加密技術出現新缺陷，嚴重程度尚無法確定。",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-08T04:14:12Z"
+  },
+  "2130085192387940411": {
+    "id": "2130085192387940411",
+    "tweet_id": "2130085192387940411",
+    "sentiment": "Bullish",
+    "stances": {
+      "MU": "Bullish",
+      "SKHY": "Bullish",
+      "WDC": "Neutral"
+    },
+    "summary": "DRAM合約價大漲看多美光與海力士，威騰持中立。",
+    "translation_zh": "補充一些消息：- DRAM（$MU / $SKHY）：據 ET News 報導，三星第四季 DRAM 合約價格季增約 20%。HBM 與伺服器 DRAM 漲幅最大，據傳 DDR4 則小幅下跌（與先前的例外情況一致）。- 硬碟（HDD），$WDC 執行長在瑞銀論壇表示：「我們正在...」",
+    "risk": "推文提及 DDR4 產品價格據傳出現小幅下跌。",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-08T04:14:17Z"
   }
 }
