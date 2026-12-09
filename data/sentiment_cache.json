@@ -75106,5 +75106,70 @@
     "risk": "高純度紅磷短缺成為AXTI等磷化銦供應鏈的主要瓶頸與限制。",
     "model": "gemini-3.8-flash",
     "analyzed_at": "2026-12-09T02:28:25Z"
+  },
+  "2130679803691065401": {
+    "id": "2130679803691065401",
+    "tweet_id": "2130679803691065401",
+    "sentiment": "Bullish",
+    "stances": {
+      "SNG": "Bullish"
+    },
+    "summary": "Singulus ($SNG) 屬 AI 瓶頸股，今日股價狂飆看多。",
+    "translation_zh": "像 Singulus ($SNG) 這樣的 AI 領域瓶頸概念股，今天股價狂飆。",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-09T16:26:09Z"
+  },
+  "2130647132386537603": {
+    "id": "2130647132386537603",
+    "tweet_id": "2130647132386537603",
+    "sentiment": "Bullish",
+    "stances": {
+      "AXTI": "Bullish",
+      "SPCX": "Bullish"
+    },
+    "summary": "看好AXTI與SPCX，因頻譜收購消息帶動股價反轉。",
+    "translation_zh": "這將與 $AXTI 一起榮登 Serenity 名人堂。有報導指出 $SPCX 正打算收購 ATEX 以獲取完全相同的 900 MHz 頻譜。3天後…啊啊啊啊啊！我原本打算把太空瓶頸的投資概念留到2027年，但決定提早分享1-2個。而且它已經開始轉向了。",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-09T16:27:03Z"
+  },
+  "2130640040632218011": {
+    "id": "2130640040632218011",
+    "tweet_id": "2130640040632218011",
+    "sentiment": "Bullish",
+    "stances": {
+      "ATEX": "Bullish",
+      "SPCX": "Neutral"
+    },
+    "summary": "彭博報導SpaceX擬收購ATEX，看多ATEX並中立看待SPCX。",
+    "translation_zh": "哇！在我發文討論如何制約伊隆·馬斯克的 $SPCX，以及 $ATEX 很有可能被收購的幾天後，彭博就報導 SpaceX 正尋求收購 ATEX。我覺得自己太神了。",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-09T16:27:22Z"
+  },
+  "2130597445302366566": {
+    "id": "2130597445302366566",
+    "tweet_id": "2130597445302366566",
+    "sentiment": "Bullish",
+    "stances": {},
+    "summary": "預測雲端巨頭將增加低功率雷射採購，看多光學需求。",
+    "translation_zh": "這只是推測，但我猜超大規模雲端業者未來幾年將因多個需求週期重疊，鎖定更多較低功率範圍的雷射。我最近看到的一個新例子是，有一種新興架構路徑能以較低雷射範圍達到 400mW - 800mW+。",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-09T16:27:51Z"
+  },
+  "2130582881840029932": {
+    "id": "2130582881840029932",
+    "tweet_id": "2130582881840029932",
+    "sentiment": "Neutral",
+    "stances": {
+      "SPCX": "Neutral"
+    },
+    "summary": "作者觀察$SPCX供應鏈依賴德國小公司，持中立看法。",
+    "translation_zh": "純粹是個觀察，我覺得AI供應鏈蠻好笑的，$SPCX或伊隆在美國太陽能與軌道資料中心的計畫核心，竟然圍繞著德國某家市值僅3.5億美元的小公司。",
+    "risk": "關鍵計畫過度依賴市值僅3.5億美元的外國小公司，隱含供應鏈集中風險。",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-09T16:28:08Z"
   }
 }
