@@ -75171,5 +75171,32 @@
     "risk": "關鍵計畫過度依賴市值僅3.5億美元的外國小公司，隱含供應鏈集中風險。",
     "model": "gemini-3.6-flash",
     "analyzed_at": "2026-12-09T16:28:08Z"
+  },
+  "2130869030210986467": {
+    "id": "2130869030210986467",
+    "tweet_id": "2130869030210986467",
+    "sentiment": "Neutral",
+    "stances": {
+      "KEYS": "Neutral",
+      "MU": "Neutral"
+    },
+    "summary": "作者參展提及KEYS與MU等攤位，持中立態度。",
+    "translation_zh": "從 $KEYS 到 $MU，在各個攤位收集紀念品真好玩笑。能在 SEMICON Japan 見到日本的朋友也很開心！",
+    "risk": "",
+    "model": "gemini-3.8-flash",
+    "analyzed_at": "2026-12-10T06:44:28Z"
+  },
+  "2130841997556720071": {
+    "id": "2130841997556720071",
+    "tweet_id": "2130841997556720071",
+    "sentiment": "Bullish",
+    "stances": {
+      "AAOI": "Bullish"
+    },
+    "summary": "AAOI管理層稱客戶極力要求擴產，態度看多。",
+    "translation_zh": "AAOI 在 TMT 會議上表示：「在我任職 AOI 的 30 年裡，從未見過投資界的看法與我們產業現況有如此大的鴻溝。這之間存在巨大的脫節……過去 10 天我和客戶開會，他們都說：『擴產、擴產。我們需要……』」",
+    "risk": "",
+    "model": "gemini-3.8-flash",
+    "analyzed_at": "2026-12-10T06:44:44Z"
   }
 }
