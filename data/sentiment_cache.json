@@ -75212,5 +75212,31 @@
     "risk": "",
     "model": "gemini-3.6-flash",
     "analyzed_at": "2026-12-11T14:54:05Z"
+  },
+  "2131604098348900376": {
+    "id": "2131604098348900376",
+    "tweet_id": "2131604098348900376",
+    "sentiment": "Bullish",
+    "stances": {
+      "ANT": "Bullish"
+    },
+    "summary": "作者看好實體AI與機器人發展，看多ANT。",
+    "translation_zh": "我認為實體AI的 $ANT / ChatGPT時刻即將到來。之前看到Unitree的人形機器人時就有這種感覺，日前在東京SEMICON Japan看到Highlanders的人形機器人後，更加深了這個想法。我感受到日本人形機器人產業擁有巨大的潛力！",
+    "risk": "",
+    "model": "gemini-3.8-flash",
+    "analyzed_at": "2026-12-12T07:36:00Z"
+  },
+  "2131565766101307670": {
+    "id": "2131565766101307670",
+    "tweet_id": "2131565766101307670",
+    "sentiment": "Neutral",
+    "stances": {
+      "ANT": "Neutral"
+    },
+    "summary": "提及OpenAI擬跟隨ANT上市，對ANT持中立觀點。",
+    "translation_zh": "OpenAI的GPT-6.3 Astra大概是我迄今用過最優秀的金融研究模型。此外據BI報導，OpenAI剛釋出將在2027上半年緊隨$ANT之後進行IPO的訊號。也許Astra看好明年初市場環境會好轉？",
+    "risk": "",
+    "model": "gemini-3.8-flash",
+    "analyzed_at": "2026-12-12T07:36:08Z"
   }
 }
