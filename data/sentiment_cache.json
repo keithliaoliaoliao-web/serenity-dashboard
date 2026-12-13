@@ -75238,5 +75238,30 @@
     "risk": "",
     "model": "gemini-3.8-flash",
     "analyzed_at": "2026-12-12T07:36:08Z"
+  },
+  "2131739085182235127": {
+    "id": "2131739085182235127",
+    "tweet_id": "2131739085182235127",
+    "sentiment": "Neutral",
+    "stances": {},
+    "summary": "發起群眾研究調查，徵詢未上市與潛力標的看法。",
+    "translation_zh": "好啦，是時候透過群眾外包來做點研究了：- 你最喜歡但目前還無法投資的未上市公司是哪家？（例如：Isomorphic、Sambanova、Highlanders、Relativity Space 等）- 你認為市場上還有哪家上市公司是大家尚未發掘的？純粹好奇，我自己的...",
+    "risk": "",
+    "model": "gemini-3.8-flash",
+    "analyzed_at": "2026-12-12T23:58:13Z"
+  },
+  "2131707875428831390": {
+    "id": "2131707875428831390",
+    "tweet_id": "2131707875428831390",
+    "sentiment": "Neutral",
+    "stances": {
+      "AMZN": "Neutral",
+      "GOOGL": "Neutral"
+    },
+    "summary": "提及AMZN與GOOGL的ASI願景，態度中立。",
+    "translation_zh": "伊隆·馬斯克現在表示，到2028年實現超級人工智慧（ASI）的機率約為100%。從Alphabet（$GOOGL）到亞馬遜（$AMZN）的美國超大型雲端巨頭可能也有類似的願景（時間點或許不同）：因此我認為世界將進入「瓶頸的黃金時代」……",
+    "risk": "推文指出發展超級人工智慧可能使全球面臨關鍵資源或技術上的各項瓶頸。",
+    "model": "gemini-3.8-flash",
+    "analyzed_at": "2026-12-12T23:58:43Z"
   }
 }
