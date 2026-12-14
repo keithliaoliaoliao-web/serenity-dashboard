@@ -891,47 +891,47 @@
   "RKLB": {
     "ticker": "RKLB",
     "ai": true,
-    "thesis_story": "Serenity 對 RKLB 的投資論點始於 2025 年 8 月，當時他將其列為未來 5 年具備衝擊 1000% 回報的太空領域首選標的。2025 年 9 月，雖然對公司公開發行 7.5 億美元股票增資表示極度不滿，但他強調市場低估了中型載荷火箭 Neutron 與衛星服務的巨大潛力，將其視為 5 年期最高確信度的持股，期待其市值達到如 SpaceX 般的規模。到了 2026 年 5 月與 8 月，RKLB 先後獲得美國太空軍 9,000 萬美元與 3.97 億美元合約，實質驗證了火箭與衛星平台實力。儘管 2026 年 6 月遭遇高 Beta 股票的市場劇烈修正，他依然堅守長期立場，至 2026 年 11 月仍持續看好 RKLB 成長為下一個 SpaceX。",
+    "thesis_story": "Serenity自2025年8月起將RKLB列為5年內具10倍潛力的首選，看好其有望複製SpaceX達3500億美元市值。2025年9月他進一步闡述論點，強調市場低估了中型運載火箭Neutron與Flatellite衛星服務的潛力；儘管對當時7.5億美元的增發稀釋表示不滿，仍將其視為5年期最高確信度標的。2026年期間，他認為競爭對手發射失敗反襯其優勢，且RKLB在2026年8月獲美國太空軍3.97億美元合約、12月再獲Viasat近6億美元訂單，實質驗證了衛星平台商業化能力。目前他持續維持極高確信度的長期多頭立場。",
     "milestones": [
       {
-        "tweet_id": "1961992261816004834",
-        "title": "列為五年高報酬潛力股",
-        "significance": "將其列為太空領域首選，看好5年衝擊高市值。"
-      },
-      {
         "tweet_id": "1968046957588631746",
-        "title": "揭示中型火箭與衛星潛力",
-        "significance": "指出中型載荷 Neutron 與衛星服務潛力未被市場完全定價。"
+        "title": "確立中型載荷與衛星潛力",
+        "significance": "點出市場忽視Neutron中型載荷與衛星服務價值，奠定5年翻倍的核心論點。"
       },
       {
         "tweet_id": "2084795597417263442",
-        "title": "獲太空軍大單驗證實力",
-        "significance": "獲3.97億美元合約，驗證Neutron火箭與衛星平台實力。"
+        "title": "獲太空軍3.97億合約",
+        "significance": "美太空軍合約實質驗證Neutron火箭與Flatellite衛星平台。"
+      },
+      {
+        "tweet_id": "2132475146422391275",
+        "title": "獲Viasat近6億大單",
+        "significance": "展示Flatellite在Neutron正式發射前即展開商業規模化。"
       }
     ],
     "risks": [
       {
         "tweet_id": "1968027977113104505",
-        "point": "公開市場出售7.5億美元股票帶來極大賣壓。"
+        "point": "公司於公開市場發售7.5億美元股票，造成股權稀釋與賣壓。"
       },
       {
-        "tweet_id": "1969227395929641349",
-        "point": "短期估值過高，且Neutron研發需要額外時間。"
+        "tweet_id": "1969157740900860220",
+        "point": "Neutron火箭研發需額外兩年時間，存在時程推遲風險。"
       },
       {
-        "tweet_id": "2070354308965728519",
-        "point": "屬高Beta標的，在全球市場修正時跌幅劇烈。"
+        "tweet_id": "2070157835137434015",
+        "point": "鷹派升息環境導致太空等高Beta族群面臨回檔與融資斷頭風險。"
       },
       {
         "tweet_id": "2118726497129423273",
-        "point": "ASTS宣佈自研中重型火箭，帶來潛在長期競爭。"
+        "point": "ASTS等同業跨入自研中重型火箭，未來恐成Neutron競爭者。"
       }
     ],
-    "tweet_count": 155,
-    "last_tweet_id": "2118726497129423273",
-    "analyzed_count": 155,
-    "generated_at": "2026-12-04T16:55:03Z",
-    "model": "gemini-3.6-flash"
+    "tweet_count": 156,
+    "last_tweet_id": "2132475146422391275",
+    "analyzed_count": 156,
+    "generated_at": "2026-12-14T22:20:05Z",
+    "model": "gemini-3.8-flash"
   },
   "AMD": {
     "ticker": "AMD",
@@ -13953,5 +13953,23 @@
     "analyzed_count": 2,
     "generated_at": "2026-12-05T07:31:36Z",
     "model": "gemini-3.5-flash-lite"
+  },
+  "VSAT": {
+    "ticker": "VSAT",
+    "ai": true,
+    "thesis_story": "在2026年4月，Serenity探討太空光學地面基礎設施瓶頸及相關供應鏈。隨後在2026年12月，Serenity注意到Viasat（$VSAT）為其Flatellite計畫向Rocket Lab提供5.91億美元的衛星訂單，同時包含額外10億美元的衛星採購選擇權。這項大額採購顯示出Viasat持續推進衛星部署與外包製造，但貼文重點更多在於評價該訂單對供應商業務規模化的意義，並未對Viasat本身的長期營運或獲利前景發表深入看法，目前整體立場維持中立。",
+    "milestones": [
+      {
+        "tweet_id": "2132475146422391275",
+        "title": "釋出大額衛星採購訂單",
+        "significance": "指出VSAT向RKLB下達近6億美元訂單與選擇權，確立其衛星採購進展。"
+      }
+    ],
+    "risks": [],
+    "tweet_count": 2,
+    "last_tweet_id": "2132475146422391275",
+    "analyzed_count": 2,
+    "generated_at": "2026-12-14T22:20:45Z",
+    "model": "gemini-3.8-flash"
   }
 }

@@ -75263,5 +75263,30 @@
     "risk": "推文指出發展超級人工智慧可能使全球面臨關鍵資源或技術上的各項瓶頸。",
     "model": "gemini-3.8-flash",
     "analyzed_at": "2026-12-12T23:58:43Z"
+  },
+  "2132475146422391275": {
+    "id": "2132475146422391275",
+    "tweet_id": "2132475146422391275",
+    "sentiment": "Bullish",
+    "stances": {
+      "RKLB": "Bullish",
+      "VSAT": "Neutral"
+    },
+    "summary": "RKLB獲VSAT巨額訂單，看好其衛星業務規模擴展。",
+    "translation_zh": "噢，$RKLB 的 Flatellite 計畫拿下了 $VSAT 價值 5.91 億美元的訂單。Viasat 還擁有額外 10 億美元的衛星採購選擇權。很高興看到 Flatellite 在 2027 年 Neutron 中型運載火箭推出前就開始擴大規模……Rocket Lab 可能是目前最獨特的公司之一。",
+    "risk": "",
+    "model": "gemini-3.8-flash",
+    "analyzed_at": "2026-12-14T22:16:21Z"
+  },
+  "2132387979599712460": {
+    "id": "2132387979599712460",
+    "tweet_id": "2132387979599712460",
+    "sentiment": "Bullish",
+    "stances": {},
+    "summary": "看好生技與機器人等 OpenAI 下游應用端受惠者。",
+    "translation_zh": "我一直在等待 2027 年來分享新週期的資訊探索！姑且不論這點，我認為各個板塊首先會出現 OpenAI 的下游贏家：例如生技領域的 Chai Discovery/Isomorphic Labs，或是機器人領域的宇樹科技/Physical Intelligence（就...",
+    "risk": "",
+    "model": "gemini-3.8-flash",
+    "analyzed_at": "2026-12-14T22:18:14Z"
   }
 }
