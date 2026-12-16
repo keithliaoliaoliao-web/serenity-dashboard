@@ -75328,5 +75328,73 @@
     "risk": "熱門太空概念股如AST與Planet Labs股價似乎正在崩跌。",
     "model": "gemini-3.7-flash",
     "analyzed_at": "2026-12-16T07:59:52Z"
+  },
+  "2133242861177200915": {
+    "id": "2133242861177200915",
+    "tweet_id": "2133242861177200915",
+    "sentiment": "Bullish",
+    "stances": {
+      "ANT": "Neutral",
+      "GOOGL": "Bullish"
+    },
+    "summary": "Google發表新模型看多GOOGL，對ANT持中立。",
+    "translation_zh": "$GOOGL 今天剛發表了用於網路防禦的 Gemini Titanium。認為未來會看到更多像 Titanium 這類特定領域的前沿模型出現。很高興看到 Google 團隊最近相較於 $ANT 和 OpenAI 展現實力。",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-16T18:52:37Z"
+  },
+  "2133222552076243411": {
+    "id": "2133222552076243411",
+    "tweet_id": "2133222552076243411",
+    "sentiment": "Bullish",
+    "stances": {
+      "SIVE": "Bullish"
+    },
+    "summary": "SIVE產能擴充迎AI雷射需求爆發，看多該股。",
+    "translation_zh": "Trendforce指出：「EML與CW-DFB雷射二極體晶片成為AI時代的戰略資產，2031年需求量將達到49.5億顆」，其中CW DFB占40.71億顆。SIVE計畫擴產至3億顆CW DFB雷射（以100mW混合規格計算，雷射年產能達15億至20億美元），開始...",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-16T18:52:53Z"
+  },
+  "2133194978893722015": {
+    "id": "2133194978893722015",
+    "tweet_id": "2133194978893722015",
+    "sentiment": "Bullish",
+    "stances": {
+      "JBL": "Bullish"
+    },
+    "summary": "JBL大幅上修AI營收成長指引，強勢看多該股。",
+    "translation_zh": "笑死 $JBL：2027會計年度AI相關營收成長率從+54%上修至+92%。對其供應鏈來說是極為強勁的財測，說好的AI放緩在哪裡？",
+    "risk": "推文提及市場對AI需求放緩的疑慮。",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-16T18:53:14Z"
+  },
+  "2133165183002648984": {
+    "id": "2133165183002648984",
+    "tweet_id": "2133165183002648984",
+    "sentiment": "Bullish",
+    "stances": {
+      "LITE": "Bullish",
+      "MRVL": "Bullish"
+    },
+    "summary": "看好MRVL與LITE垂直整合趨勢及上游雷射公司戰略價值。",
+    "translation_zh": "我認為今天的收購案以及隨後亞馬遜數十億美元的長期協議，展現了全球最具戰略價值與擴展性的公司正源自上游雷射企業。繼 $MRVL 與 $LITE 之後，垂直整合的趨勢非常強勁。OmniVision -> 收購 Casela 以",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-16T18:53:21Z"
+  },
+  "2133115598767014310": {
+    "id": "2133115598767014310",
+    "tweet_id": "2133115598767014310",
+    "sentiment": "Bullish",
+    "stances": {
+      "AMZN": "Bullish",
+      "STM": "Bullish"
+    },
+    "summary": "STM與亞馬遜簽署數十億美元大單，看多STM與AMZN。",
+    "translation_zh": "哇！STM與亞馬遜（AWS）簽署了數十億美元的InP CW DFB雷射協議。 -> STM今天宣布收購Almae雷射製造能力（一家小型歐洲光學公司）。 -> 接著就與亞馬遜簽署了數十億美元的雷射協議，哈哈。",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-16T18:53:30Z"
   }
 }
