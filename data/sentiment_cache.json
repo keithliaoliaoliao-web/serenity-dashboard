@@ -75436,5 +75436,19 @@
     "risk": "提及近期 AI 相關股票表現不如預期。",
     "model": "gemini-3.5-flash",
     "analyzed_at": "2026-12-17T14:16:30Z"
+  },
+  "2133570433459106072": {
+    "id": "2133570433459106072",
+    "tweet_id": "2133570433459106072",
+    "sentiment": "Neutral",
+    "stances": {
+      "MU": "Neutral",
+      "WOLF": "Neutral"
+    },
+    "summary": "美光與Wolfspeed達成重大協議，持中立觀望。",
+    "translation_zh": "哇這真讓我意想不到：美光對Wolfspeed進行2億美元的股權投資，隨後宣布一項6億美元的交易。—「這項多年期協議專注於開發300mm碳化矽解決方案，以解決先進封裝的散熱挑戰」—「另外，美光與Wolfspeed……」",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-17T23:35:35Z"
   }
 }
