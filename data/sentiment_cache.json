@@ -75512,5 +75512,44 @@
     "risk": "",
     "model": "gemini-3.5-flash",
     "analyzed_at": "2026-12-22T11:21:54Z"
+  },
+  "2135429011136549040": {
+    "id": "2135429011136549040",
+    "tweet_id": "2135429011136549040",
+    "sentiment": "Bullish",
+    "stances": {
+      "AGLT": "Bullish"
+    },
+    "summary": "看好 AGLT 大漲，為最喜愛的美國人形機器人股。",
+    "translation_zh": "很高興 $AGLT 在過去一個月內大漲了 171%，它一直是我最喜愛的美國上市人形機器人概念股。我很早就分享了關於實體人工智慧（Physical AI）的長期觀點，正如在 Agility、綠的諧波（Leaderdrive）、宇樹科技（Unitree）與哈默納科（Harmonic Drive）上所見。不過人形機器人／實體 AI 領域確實變得更加……",
+    "risk": "",
+    "model": "gemini-3.8-flash",
+    "analyzed_at": "2026-12-22T19:08:34Z"
+  },
+  "2135408593386324239": {
+    "id": "2135408593386324239",
+    "tweet_id": "2135408593386324239",
+    "sentiment": "Neutral",
+    "stances": {
+      "AXTI": "Neutral"
+    },
+    "summary": "重提美中緊張下AXTI磷化銦瓶頸框架，態度中立。",
+    "translation_zh": "顯然我針對像 $AXTI 這類磷化銦基板的瓶頸分析架構被納入了瑞士私人銀行的報告中……隨後還被日本券商進行了日文分析。但鑑於近期美中市場的緊張局勢，現在正是再次提出這個議題的好時機！",
+    "risk": "美中之間近期的市場與地緣政治緊張局勢。",
+    "model": "gemini-3.7-flash",
+    "analyzed_at": "2026-12-22T19:12:10Z"
+  },
+  "2135300813413355548": {
+    "id": "2135300813413355548",
+    "tweet_id": "2135300813413355548",
+    "sentiment": "Bullish",
+    "stances": {
+      "NVDA": "Bullish"
+    },
+    "summary": "Ibiden產能售罄，NVDA需求能見度高看多",
+    "translation_zh": "哇，Ibiden 的產能幾乎一路售罄到接近 2035 年。將近整整十年的需求能見度實在太瘋狂了，其中 $NVDA 貢獻良多。即使整體 AI 資本支出放緩，我們仍會看到特定上游瓶頸加速成長。上游供應鏈優勢顯著。",
+    "risk": "即使整體 AI 資本支出可能放緩，特定上游環節仍有瓶頸加速風險。",
+    "model": "gemini-3.7-flash",
+    "analyzed_at": "2026-12-22T19:13:49Z"
   }
 }
