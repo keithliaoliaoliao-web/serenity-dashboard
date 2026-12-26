@@ -75650,5 +75650,18 @@
     "risk": "",
     "model": "gemini-3.6-flash",
     "analyzed_at": "2026-12-26T09:48:23Z"
+  },
+  "2136817734407381110": {
+    "id": "2136817734407381110",
+    "tweet_id": "2136817734407381110",
+    "sentiment": "Neutral",
+    "stances": {
+      "MTX": "Neutral"
+    },
+    "summary": "推主中立提及 $MTX 為美國唯一金屬鈣生產商。",
+    "translation_zh": "不好意思，但有人能告訴我為什麼一家貓砂公司 $MTX 偏偏是美國唯一的金屬鈣生產商嗎？",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-26T16:17:12Z"
   }
 }
