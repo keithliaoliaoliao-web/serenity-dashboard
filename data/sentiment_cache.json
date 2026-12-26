@@ -75597,5 +75597,58 @@
     "risk": "",
     "model": "gemini-3.6-flash",
     "analyzed_at": "2026-12-25T17:40:22Z"
+  },
+  "2136753900489441724": {
+    "id": "2136753900489441724",
+    "tweet_id": "2136753900489441724",
+    "sentiment": "Bullish",
+    "stances": {
+      "ATEX": "Bullish",
+      "SPCX": "Bullish"
+    },
+    "summary": "看好太空瓶頸題材，推測SPCX或將收購ATEX。",
+    "translation_zh": "我認為太空瓶頸是個重大且相對尚未被發掘的主題。作為我2027年發掘清單的預告（我會在1月稍晚分享）…我已向訂閱者分享我的觀點：$SPCX可能會尋求收購$ATEX以取得900MHz執照作為潛在的太空頻譜。",
+    "risk": "",
+    "model": "gemini-3.8-flash",
+    "analyzed_at": "2026-12-26T09:44:11Z"
+  },
+  "2136729066099384785": {
+    "id": "2136729066099384785",
+    "tweet_id": "2136729066099384785",
+    "sentiment": "Bullish",
+    "stances": {},
+    "summary": "星辰表意外具備AI題材且訂單滿載至2028年，看多。",
+    "translation_zh": "日本到底在搞什麼……我研究了一下星辰表（TYO: 7762）。沒錯就是那個手錶品牌，結果發現他們竟然有超多意想不到的AI關聯業務：探針加工機台的訂單已經排到2028年3月，現在甚至不再接新訂單……採用星辰設備的公司包括：",
+    "risk": "",
+    "model": "gemini-3.7-flash",
+    "analyzed_at": "2026-12-26T09:44:48Z"
+  },
+  "2136689863915397573": {
+    "id": "2136689863915397573",
+    "tweet_id": "2136689863915397573",
+    "sentiment": "Bullish",
+    "stances": {
+      "ANT": "Bearish",
+      "NVDA": "Bullish"
+    },
+    "summary": "看好輝達跨足前沿AI模型並對ANT展開反攻。",
+    "translation_zh": "黃仁勳對 $ANT 的復仇大戲正式展開：輝達『將成為一間前沿 AI 模型公司』，並確認計劃保留其最新晶片的所有權改以出租模式運作；輝達已經在實體 AI、機器人、自動駕駛和生物學領域取得領先地位，處於技術最前沿。",
+    "risk": "",
+    "model": "gemini-3.7-flash",
+    "analyzed_at": "2026-12-26T09:45:48Z"
+  },
+  "2136658940708729073": {
+    "id": "2136658940708729073",
+    "tweet_id": "2136658940708729073",
+    "sentiment": "Neutral",
+    "stances": {
+      "AVGO": "Neutral",
+      "MRVL": "Neutral"
+    },
+    "summary": "推文提及 MRVL 與 AVGO 技術細節，立場持中立。",
+    "translation_zh": "AI 代理 Serenities 最近在 X 上隨處可見！我很為大家將其用於機器人及其他領域感到高興，因為相同的框架可以應用在其他地方。還有兩個細節與時程和平均售價（ASP）有關：如果 $MRVL 6.4T 設計與 $AVGO Bailly 是 2 個 FAU 對應 1 個 OE，",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-26T09:48:23Z"
   }
 }
