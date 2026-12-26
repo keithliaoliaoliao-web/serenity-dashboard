@@ -75663,5 +75663,18 @@
     "risk": "",
     "model": "gemini-3.6-flash",
     "analyzed_at": "2026-12-26T16:17:12Z"
+  },
+  "2136921672200679919": {
+    "id": "2136921672200679919",
+    "tweet_id": "2136921672200679919",
+    "sentiment": "Bullish",
+    "stances": {
+      "SIVE": "Bullish"
+    },
+    "summary": "CW雷射晶片供不應求，看好SIVE等供應商發展。",
+    "translation_zh": "Cambridge 本週提交了關於 CW 雷射的申報文件，可作為商用 CW 雷射市場（$SIVE、古河電工等）的解讀參考：-「CW 雷射晶片目前面臨短缺，整體需求超過供給。」-「鑑於當前雷射晶片短缺，商業採購協議……」",
+    "risk": "",
+    "model": "gemini-3.8-flash",
+    "analyzed_at": "2026-12-26T20:47:06Z"
   }
 }
