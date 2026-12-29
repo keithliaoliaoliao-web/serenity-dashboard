@@ -75701,5 +75701,16 @@
     "risk": "",
     "model": "gemini-3.5-flash-lite",
     "analyzed_at": "2026-12-29T01:05:48Z"
+  },
+  "2137888794242396297": {
+    "id": "2137888794242396297",
+    "tweet_id": "2137888794242396297",
+    "sentiment": "Bullish",
+    "stances": {},
+    "summary": "作者提及Sherritt與Gold Reserve單日暴漲抱持看多看法。",
+    "translation_zh": "Sherritt單日暴漲92.31%有點瘋狂。不確定大家是否還記得……但在今年一月委內瑞拉政權更迭後，我分享了對Gold Reserve的投資論述。那檔股票隔天也收漲+92.86%。所以這次古巴的情況感覺非常有既視感。",
+    "risk": "",
+    "model": "gemini-3.5-flash",
+    "analyzed_at": "2026-12-29T16:31:04Z"
   }
 }
