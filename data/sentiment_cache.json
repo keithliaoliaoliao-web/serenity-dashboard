@@ -75676,5 +75676,30 @@
     "risk": "",
     "model": "gemini-3.8-flash",
     "analyzed_at": "2026-12-26T20:47:06Z"
+  },
+  "2137587009795621143": {
+    "id": "2137587009795621143",
+    "tweet_id": "2137587009795621143",
+    "sentiment": "Bullish",
+    "stances": {
+      "COHR": "Bullish",
+      "LITE": "Bullish"
+    },
+    "summary": "看好COHR與LITE，光學需求強勁且產品均價調漲。",
+    "translation_zh": "當川普忙著空襲古巴時...來自 COHR 到 LITE 的光學需求持續呈現超級週期早期的態勢，部分模組廠商調升產品平均售價：800G 光收發器 ASP 調漲 10%；1.6T ASP 調漲 25% 至 30%（消息來源：上海證券）。",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-29T01:00:20Z"
+  },
+  "2137452446360457440": {
+    "id": "2137452446360457440",
+    "tweet_id": "2137452446360457440",
+    "sentiment": "Neutral",
+    "stances": {},
+    "summary": "猜測美國將接管古巴，內容未涉及具體個股。",
+    "translation_zh": "猜測美國現在要接管古巴了 https://t.co/0Q92sg4NHE",
+    "risk": "",
+    "model": "gemini-3.5-flash-lite",
+    "analyzed_at": "2026-12-29T01:05:48Z"
   }
 }
