@@ -75739,5 +75739,47 @@
     "risk": "目前資產多處於受困狀態，且政權更迭純屬地緣政治假設情境。",
     "model": "gemini-3.8-flash",
     "analyzed_at": "2026-12-29T22:40:37Z"
+  },
+  "2138297557424230554": {
+    "id": "2138297557424230554",
+    "tweet_id": "2138297557424230554",
+    "sentiment": "Neutral",
+    "stances": {
+      "TSLA": "Neutral",
+      "WOLF": "Neutral"
+    },
+    "summary": "作者討論固態變壓器趨勢，對TSLA與WOLF持中立看待。",
+    "translation_zh": "伊隆·馬斯克在一篇關於 $TSLA Powercore 的貼文中表示：「固態變壓器是未來」。大眾集思廣益總是更有趣……有人有像 $WOLF、英飛凌、台達電、Sumida、Tokuyama 等固態變壓器的相關標的推薦嗎？",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-30T19:26:40Z"
+  },
+  "2138277133072126235": {
+    "id": "2138277133072126235",
+    "tweet_id": "2138277133072126235",
+    "sentiment": "Bullish",
+    "stances": {
+      "NBIS": "Bullish",
+      "SHAZ": "Bullish"
+    },
+    "summary": "看好SHAZ簽署高價GPU大單，對NBIS具正面解讀作用。",
+    "translation_zh": "我總是喜歡看其他公司對 $NBIS / Neocloud 的延伸解讀... 今天 $SHAZ 與 AI 客戶簽署了一份為期 4.75 年、10.6 MW 價值 9.2 億美元的 GPU 合約。顯然這是以更高的價格重新調價簽約... 如果從主要候選者來計算，增幅可能達 +21%。",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-30T19:27:05Z"
+  },
+  "2138245236954448308": {
+    "id": "2138245236954448308",
+    "tweet_id": "2138245236954448308",
+    "sentiment": "Bullish",
+    "stances": {
+      "AXTI": "Bullish",
+      "SIVE": "Bullish"
+    },
+    "summary": "外資關注AXTI與SIVE，InP基板大漲看好後市。",
+    "translation_zh": "當外資注意到你先前發掘的 $AXTI、Rasa、$SIVE 等標的時真令人開心！有趣的是：光是過去一週，4吋磷化銦（InP）基板報價就大幅上漲了52.8%。",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-30T19:27:15Z"
   }
 }
