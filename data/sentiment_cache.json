@@ -75781,5 +75781,33 @@
     "risk": "",
     "model": "gemini-3.6-flash",
     "analyzed_at": "2026-12-30T19:27:15Z"
+  },
+  "2138609011805016134": {
+    "id": "2138609011805016134",
+    "tweet_id": "2138609011805016134",
+    "sentiment": "Bullish",
+    "stances": {
+      "AVGO": "Bullish",
+      "LITE": "Bullish",
+      "SIVE": "Bullish"
+    },
+    "summary": "光學缺貨嘉惠AVGO、LITE及SIVE，全面看多。",
+    "translation_zh": "最新光學元件缺貨總結：- 100mW 以上的中階雷射面臨較高技術門檻且供應相對有限（對 $SIVE 為正面利多解讀）。- $AVGO 與 $LITE 已將中階雷射平均單價（ASP）調漲 8-9%，100mW 目前定價約為 4.4 至 5 美元。",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-31T16:19:01Z"
+  },
+  "2138599913999237257": {
+    "id": "2138599913999237257",
+    "tweet_id": "2138599913999237257",
+    "sentiment": "Bullish",
+    "stances": {
+      "AXTI": "Bullish"
+    },
+    "summary": "看多AXTI：磷化銦無過剩風險，調漲報價具強大槓桿。",
+    "translation_zh": "新年快樂，但供參：根據我與 JX 工程師的討論，InP（磷化銦）基板擴產計畫需約 5 年才能全面開出產能。我不認為近期會有供過於求的風險，並看好 $AXTI 能維持強大的經濟槓桿（正如 4 吋基板報價調升 52.8% 所示）。",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-31T16:20:40Z"
   }
 }
