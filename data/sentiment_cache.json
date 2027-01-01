@@ -75822,5 +75822,29 @@
     "risk": "",
     "model": "gemini-3.6-flash",
     "analyzed_at": "2027-01-01T03:47:22Z"
+  },
+  "2138948379950682541": {
+    "id": "2138948379950682541",
+    "tweet_id": "2138948379950682541",
+    "sentiment": "Bullish",
+    "stances": {},
+    "summary": "日本產業高層一致看好伊藤忠商事為2027首選股票。",
+    "translation_zh": "據悉他們訪問了從信越化學到東京威力科創等多位日本產業高層，選出他們2027年最看好的第一名股票。獲得最多票數的第一名是：1. 伊藤忠商事 (8001)：共獲得8票。顯然他們擁有各式各樣的資產。",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2027-01-01T12:33:09Z"
+  },
+  "2138853315530420652": {
+    "id": "2138853315530420652",
+    "tweet_id": "2138853315530420652",
+    "sentiment": "Bullish",
+    "stances": {
+      "TSLA": "Bullish"
+    },
+    "summary": "推主看好特斯拉Optimus進展，預期將取代體力勞動。",
+    "translation_zh": "是我的錯覺嗎？照整個產業現在這勢頭，靠勞力吃飯的是不是快涼了？（$TSLA Optimus 3 演示）https://t.co/AiwMde2HhQ",
+    "risk": "",
+    "model": "gemini-3.5-flash",
+    "analyzed_at": "2027-01-01T12:36:56Z"
   }
 }
