@@ -75809,5 +75809,18 @@
     "risk": "",
     "model": "gemini-3.6-flash",
     "analyzed_at": "2026-12-31T16:20:40Z"
+  },
+  "2138758863335891380": {
+    "id": "2138758863335891380",
+    "tweet_id": "2138758863335891380",
+    "sentiment": "Bullish",
+    "stances": {
+      "TSLA": "Bullish"
+    },
+    "summary": "推主對 TSLA 與人形機器人發展感到振奮，極力看多。",
+    "translation_zh": "哇，TSLA 和伊隆·馬斯克加油！看到美國的人形機器人在踢足球真是太酷了。",
+    "risk": "",
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2027-01-01T03:47:22Z"
   }
 }
